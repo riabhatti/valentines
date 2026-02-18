@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  font-family: Georgia, serif;
+}
+
+.container {
+  text-align: center;
+}
+
+.screen {
+  width: 100%;
+}
+
+/* The image + button wrapper */
+.hero {
+  position: relative;
+  width: 320px;          /* match your image width */
+  margin: 0 auto;
+}
+
+.first-img {
+  width: 320px;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Button ON TOP of the image */
+.start-btn {
+  position: absolute;
+  left: 50%;
+  top: 52%;              /* move up/down to taste */
+  transform: translate(-50%, -50%);
+  padding: 12px 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ffb3c700;
+  color: rgb(54, 52, 52);
+  transition: 0.2s;
+  font-family: 'Playfair Display', serif;
+  
+}
+
+.start-btn:hover {
+  background: #ff8fb0;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Envelope screen */
+.env-area {
+  position: relative;
+  width: 300px;
+  margin: 0 auto;
+}
+
+.envelope {
+  width: 300px;
+  cursor: pointer;
+  display: block;
+}
+
+/* Message popup */
+.message {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  background: rgba(255, 255, 255, 0);
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 11px;
+}
+
+.decor {
+  position: fixed;
+  width: 120px;  /* change size */
+  opacity: 0.9;
+  pointer-events: none; /* prevents blocking clicks */
+}
+
+/* Position each one */
+.decor1 {
+  top: 5%;
+  left: 5%;
+}
+
+.decor2 {
+  bottom: 8%;
+  left: 7%;
+   width: 180px;
+}
+
+.decor3 {
+  top: 20%;
+  right: 25%;
+}
+
+.decor4 {
+  bottom: 5%;
+  right: 5%;
+   width: 280px;
+}
+
+.decor5 {
+  top: 20%;
+  left: 15%;
+   width: 280px;
+}

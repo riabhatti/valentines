@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You Got Mail</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <!-- Decorations -->
+<img src="images/stamp.jpg" class="decor decor1">
+<img src="images/star.jpg" class="decor decor2">
+<img src="images/bunny.jpg" class="decor decor3">
+<img src="images/envelope.jpg" class="decor decor4">
+<img src="images/sparkle.jpg" class="decor decor5">
+
+  <div class="container">
+
+    <!-- SCREEN 1 -->
+    <div id="screen1" class="screen">
+      <div class="hero">
+        <img src="images/first.png" class="first-img" alt="You got some mail">
+        <button id="startBtn" class="start-btn">Looks like you received some mail... click to open!</button>
+      </div>
+    </div>
+
+    <!-- SCREEN 2 -->
+    <div id="screen2" class="screen hidden">
+      <div class="env-area">
+        <img id="envImg" class="envelope" src="images/env_closed.jpg" alt="Envelope">
+
+        <div id="message" class="message hidden">
+          <p>Happy belated Valentine's Mikey bear💌</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
